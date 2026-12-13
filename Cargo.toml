@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["embedded-hal-spec"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+creusot-std = { version = "0.16.0", default-features = false }
+
+[workspace.lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(creusot)'] }
