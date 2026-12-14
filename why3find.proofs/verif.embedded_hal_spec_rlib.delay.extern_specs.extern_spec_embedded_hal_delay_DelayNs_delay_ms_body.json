@@ -1,0 +1,13 @@
+{
+  "profile": [],
+  "proofs": {
+    "Coma": {
+      "vc_delay_ns_Self_": { "prover": "alt-ergo", "time": 0.006 },
+      "vc_extern_spec_embedded_hal_delay_DelayNs_delay_ms_body_Self_": {
+        "prover": "alt-ergo",
+        "time": 0.028
+      },
+      "vc_set_MAX_MILLIS": { "prover": "alt-ergo", "time": 0.006 }
+    }
+  }
+}

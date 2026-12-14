@@ -11,6 +11,10 @@ build:
     cargo build
     cargo build --target {{mcu}}
 
+# Runtime tests (normal Rust, no Creusot)
+test:
+    cargo test
+
 # Proofs for 32-bit (MCU)
 prove-32:
     rm -rf target/creusot
@@ -23,4 +27,4 @@ prove-64:
     cargo creusot --erasure-check
 
 # Everything. 64-bit runs last, so why3find.proofs keeps its records.
-verify: build prove-32 prove-64
+verify: build test prove-32 prove-64

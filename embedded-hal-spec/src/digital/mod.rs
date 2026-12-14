@@ -1,7 +1,7 @@
 use creusot_std::prelude::*;
-use embedded_hal::digital::{InputPin, OutputPin};
 #[cfg_attr(not(creusot), allow(unused_imports))]
 use embedded_hal::digital::PinState;
+use embedded_hal::digital::{InputPin, OutputPin};
 
 #[cfg(creusot)]
 mod extern_specs;
@@ -27,7 +27,12 @@ pub fn drives<E>(res: Result<(), E>, after: PinState, target: PinState) -> bool 
 }
 
 #[logic(open)]
-pub fn queried<E>(res: Result<bool, E>, before: PinState, after: PinState, target: PinState) -> bool {
+pub fn queried<E>(
+    res: Result<bool, E>,
+    before: PinState,
+    after: PinState,
+    target: PinState,
+) -> bool {
     pearlite! {
         match res {
             Ok(b) => b == (before == target) && after == before,
