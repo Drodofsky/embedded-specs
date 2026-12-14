@@ -1,0 +1,12 @@
+{
+  "profile": [],
+  "proofs": {
+    "Coma": {
+      "vc_extern_spec_T_OutputPin__refmut_T_set_low_body_T": {
+        "prover": "alt-ergo",
+        "time": 0.008
+      },
+      "vc_set_low_T": { "prover": "alt-ergo", "time": 0.01 }
+    }
+  }
+}

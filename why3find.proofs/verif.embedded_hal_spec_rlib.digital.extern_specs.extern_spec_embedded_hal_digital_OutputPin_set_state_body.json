@@ -1,0 +1,13 @@
+{
+  "profile": [],
+  "proofs": {
+    "Coma": {
+      "vc_extern_spec_embedded_hal_digital_OutputPin_set_state_body_Self_": {
+        "prover": "alt-ergo",
+        "time": 0.011
+      },
+      "vc_set_high_Self_": { "prover": "alt-ergo", "time": 0.01 },
+      "vc_set_low_Self_": { "prover": "alt-ergo", "time": 0.012 }
+    }
+  }
+}

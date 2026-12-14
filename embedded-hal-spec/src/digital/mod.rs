@@ -20,3 +20,10 @@ pub fn drives<E>(res: Result<(), E>, after: PinState, target: PinState) -> bool 
         }
     }
 }
+
+impl<T: OutputPinSpec + ?Sized> OutputPinSpec for &mut T {
+    #[logic(open)]
+    fn output_state(self) -> PinState {
+        pearlite! { (*self).output_state() }
+    }
+}
