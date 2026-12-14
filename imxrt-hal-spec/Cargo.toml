@@ -1,0 +1,13 @@
+[package]
+name = "imxrt-hal-spec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+creusot-std.workspace = true
+imxrt-hal.workspace = true
+imxrt-ral.workspace = true
+
+[lints]
+workspace = true
