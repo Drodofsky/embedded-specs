@@ -1,0 +1,22 @@
+{
+  "profile": [],
+  "proofs": {
+    "Coma": {
+      "vc_branch_Result_bool_Error": { "prover": "alt-ergo", "time": 0.012 },
+      "vc_elim_Break": { "prover": "alt-ergo", "time": 0.011 },
+      "vc_elim_Continue": { "prover": "alt-ergo", "time": 0.011 },
+      "vc_extern_spec_embedded_hal_digital_StatefulOutputPin_toggle_body_Self_": {
+        "prover": "alt-ergo",
+        "time": 0.021
+      },
+      "vc_from_Error": { "prover": "alt-ergo", "time": 0.007 },
+      "vc_from_PinState": { "prover": "alt-ergo", "time": 0.007 },
+      "vc_from_residual_Result_unit_Error": {
+        "prover": "alt-ergo",
+        "time": 0.006
+      },
+      "vc_is_set_low_Self_": { "prover": "alt-ergo", "time": 0.012 },
+      "vc_set_state_Self_": { "prover": "alt-ergo", "time": 0.014 }
+    }
+  }
+}

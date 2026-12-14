@@ -1,0 +1,11 @@
+{
+  "profile": [],
+  "proofs": {
+    "Coma": {
+      "vc_extern_spec_Error_core_convert_Infallible_kind_body": {
+        "prover": "alt-ergo",
+        "time": 0.013
+      }
+    }
+  }
+}
